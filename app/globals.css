@@ -1,26 +1,93 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-body: var(--font-poppins), sans-serif;
+  --font-heading: var(--font-sora), sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+/* Colors */
+@theme {
+  /* Saffron */
+  --color-saffron-50: #fffaf1;
+  --color-saffron-100: #ffefd4;
+  --color-saffron-200: #ffe7bf;
+  --color-saffron-300: #ffdba1;
+  --color-saffron-400: #ffd58f;
+  --color-saffron-500: #ffca73;
+  --color-saffron-600: #e8b869;
+  --color-saffron-700: #b58f52;
+  --color-saffron-800: #8c6f3f;
+  --color-saffron-900: #6b5530;
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  /* Crimson */
+  --color-crimson-50: #fbebed;
+  --color-crimson-100: #f2c2c6;
+  --color-crimson-200: #eca5aa;
+  --color-crimson-300: #e37c83;
+  --color-crimson-400: #dd626b;
+  --color-crimson-500: #d53b46;
+  --color-crimson-600: #c23640;
+  --color-crimson-700: #972a32;
+  --color-crimson-800: #752027;
+  --color-crimson-900: #59191d;
+
+  /* Bluebell */
+  --color-bluebell-50: #eff7ff;
+  --color-bluebell-100: #cee7ff;
+  --color-bluebell-200: #b6dbff;
+  --color-bluebell-300: #94caff;
+  --color-bluebell-400: #80c0ff;
+  --color-bluebell-500: #60b0ff;
+  --color-bluebell-600: #57a0e8;
+  --color-bluebell-700: #447db5;
+  --color-bluebell-800: #35618c;
+  --color-bluebell-900: #284a6b;
+
+  /* Navy */
+  --color-navy-50: #e6e6ee;
+  --color-navy-100: #b0b2ca;
+  --color-navy-200: #8a8cb0;
+  --color-navy-300: #54588c;
+  --color-navy-400: #333876;
+  --color-navy-500: #000654;
+  --color-navy-600: #00054c;
+  --color-navy-700: #00043c;
+  --color-navy-800: #00032e;
+  --color-navy-900: #000323;
+
+  /* White */
+  --color-white-50: #fefefe;
+  --color-white-100: #fafafa;
+  --color-white-200: #f8f8f8;
+  --color-white-300: #f5f5f5;
+  --color-white-400: #f3f3f3;
+  --color-white-500: #f0f0f0;
+  --color-white-600: #dadada;
+  --color-white-700: #aaaaaa;
+  --color-white-800: #848484;
+  --color-white-900: #656565;
+
+  /* Dark gray */
+  --color-dark-gray-50: #e8e8e8;
+  --color-dark-gray-100: #b9b9b9;
+  --color-dark-gray-200: #979797;
+  --color-dark-gray-300: #686868;
+  --color-dark-gray-400: #4a4a4a;
+  --color-dark-gray-500: #1d1d1d;
+  --color-dark-gray-600: #1a1a1a;
+  --color-dark-gray-700: #151515;
+  --color-dark-gray-800: #101010;
+  --color-dark-gray-900: #0c0c0c;
+
+  /* Black */
+  --color-black-50: #e7e7e7;
+  --color-black-100: #b4b4b4;
+  --color-black-200: #8f8f8f;
+  --color-black-300: #5c5c5c;
+  --color-black-400: #3d3d3d;
+  --color-black-500: #0c0c0c;
+  --color-black-600: #0b0b0b;
+  --color-black-700: #090909;
+  --color-black-800: #070707;
+  --color-black-900: #050505;
 }

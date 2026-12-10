@@ -1,0 +1,33 @@
+# AI LOG
+
+## Color palette in global CSS
+
+**Tool used:** Claude Code (Claude Opus 5.5) in VS Code
+
+**Date:** 10 December 2026
+
+**Purpose:** Add all my colors to my global CSS as Tailwind color variables. I gave the AI a screenshot of the palette: Saffron, Crimson, Bluebell, Navy, White, Dark gray and Black, each with shades 50–900.
+
+**Outcome:** The AI read the hex codes from the screenshot and added them to the `@theme` block in `globals.css` as Tailwind color variables (for example `--color-saffron-500`).
+
+It also pointed out that plain `bg-white` and `text-black` still give Tailwind's pure white and black, not my palette colors.
+
+**After using AI:** I looked over fast to see if the colors were correctly added to the `@theme` block in `globals.css` and confirmed that they were.
+
+---
+
+## Logo.tsx file structure
+
+**Tool used:** Claude Code (Claude Opus 5.5) in VS Code
+
+**Date:** 10 December 2026
+
+**Purpose:** Ask whether I should make two different files for my logo: one regular `Logo` and one `DarkLogo`.
+
+**Outcome:** The AI recommended keeping one file with one component. It suggested one `Logo` component with `textColor` and `accentColor` props (defaults `#F0F0F0` and `#60B0FF`), for example `<Logo textColor="#111" accentColor="#111" />` for a dark version. Another option was to use `fill="currentColor"` and set the color with a Tailwind class like `<Logo className="text-black" />`.
+
+**After using AI:** I decided to follow the AI's recommendation and keep only one `Logo` component. I removed `DarkLogo` and added optional `textColor`, `accentColor` and `className` props. Each path uses its prop as the fill and falls back to the original color if no prop is given (`textColor ?? "#F0F0F0"` and `accentColor ?? "#60B0FF"`). I didn't use `fill="currentColor"`, so the colors are set through the props and not through Tailwind text classes.
+
+I also gave the SVG a responsive size with Tailwind (`h-8 md:h-10 w-auto`) and added any extra classes from the `className` prop.
+
+---
