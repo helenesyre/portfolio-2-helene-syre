@@ -91,3 +91,22 @@
   --color-black-800: #070707;
   --color-black-900: #050505;
 }
+@layer base {
+  body {
+    @apply font-body text-base bg-black-500;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-heading text-white-500;
+  }
+
+  p,
+  a {
+    @apply text-white-500;
+  }
+}
