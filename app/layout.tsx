@@ -5,6 +5,7 @@ import Navbar from "./_components/navigation/Navbar";
 import Footer from "./_components/footer/Footer";
 import "@fortawesome/fontawesome-svg-core/styles.css";
 import { config } from "@fortawesome/fontawesome-svg-core";
+import { Suspense } from "react";
 
 config.autoAddCss = false;
 
@@ -32,7 +33,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col">
         {/* Navigation */}
-        <Navbar />
+        <Suspense>
+          <Navbar />
+        </Suspense>
         <main className="flex flex-col flex-1">{children}</main>
         {/* Footer */}
         <Footer />
