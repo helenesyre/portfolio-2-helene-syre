@@ -3,6 +3,7 @@ import type { Project } from "../_lib/types";
 export const projects: Project[] = [
   {
     id: 1,
+    slug: "example-project",
     title: "Example Project",
     subtitle: "An example project subtitle",
     description: "This is an example project.",
@@ -14,6 +15,7 @@ export const projects: Project[] = [
   },
   {
     id: 2,
+    slug: "another-project",
     title: "Another Project",
     subtitle: "Another example project subtitle",
     description: "This is another example project.",

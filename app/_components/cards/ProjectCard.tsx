@@ -32,6 +32,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
           Project
         </a>
       )}
+      <a href={`/projects/${project.slug}`}>view details</a>
     </div>
   );
 }
