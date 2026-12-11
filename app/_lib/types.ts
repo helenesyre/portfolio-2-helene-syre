@@ -1,3 +1,10 @@
+import type { TagColorVariantType } from "../_components/ui/Tags";
+
+export type ProjectTag = {
+  label: string;
+  color: TagColorVariantType;
+};
+
 export type Project = {
   id: number;
   slug: string;
@@ -5,8 +12,7 @@ export type Project = {
   subtitle?: string;
   description: string;
   image: string;
-  tags?: string[];
+  tags?: ProjectTag[];
   gitHubUrl?: string;
   liveUrl?: string;
-  projectUrl?: string;
 };

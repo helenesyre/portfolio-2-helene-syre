@@ -31,3 +31,23 @@ It also pointed out that plain `bg-white` and `text-black` still give Tailwind's
 I also gave the SVG a responsive size with Tailwind (`h-8 md:h-10 w-auto`) and added any extra classes from the `className` prop.
 
 ---
+
+## Primary button gradient and glow
+
+**Tool used:** Claude Code (Claude Opus 5.5) in VS Code
+
+**Date:** 11 December 2026
+
+**Purpose:** I had got my gradient background and blue glow code to work from copy and pasting it from my Figma code. I also added a hover effect with transition, easing and duration but it wouldn't animate the gradient smoothly, so I asked the AI for a solution.
+
+I also had added a glow with `hover:shadow-bluebell-500/60`, but it only showed underneath the button rather than around it. So I asked the AI how to make the glow go around the whole button.
+
+**Outcome:** The fade didn't work because browsers can't animate gradients. The AI moved the gradient to a `before:` layer behind the text that starts invisible (`before:opacity-0`) and fades in on hover (`hover:before:opacity-100`), with its own `before:transition-opacity before:ease-in before:duration-300`. It added `relative isolate` to keep the layer inside the button and behind the text.
+
+I had changed the glow to `hover:shadow-bluebell-500/60`, but it only showed underneath. The AI explained that the shape came from the `hover:shadow-md` that all buttons share, and that the color class only changes its color. It replaced it with `hover:shadow-[0_0_12px_0_rgb(96_176_255/0.6)]!`, which has no offset, so the glow goes around the whole button. The `!` makes it win over `hover:shadow-md`.
+
+**After using AI:** I updated the primary button's color class to remove the `hover:shadow-[0_0_12px_0_rgb(96_176_255/0.6)]!` and the `hover:shadow-md` for the glow effect.
+
+The gradient fade now works smoothly with the `before:` layer, and the glow has been removed.
+
+---

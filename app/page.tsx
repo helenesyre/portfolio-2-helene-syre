@@ -1,10 +1,27 @@
+import { projects } from "./data/projects";
+import ProjectCard from "./_components/cards/ProjectCard";
+import Button from "./_components/ui/Button";
+
 export default function Home() {
   return (
     <div className="px-16">
-      <main>
-        <h1>Welcome to My Portfolio</h1>
-        <p>Explore my projects and get to know my work.</p>
-      </main>
+      {/* Projects section */}
+      <section className="my-48">
+        <div className="flex items-center justify-between mb-12">
+          <h2>Projects</h2>
+          <Button variant="medium" color="tertiary" href="/projects">
+            See all projects
+          </Button>
+        </div>
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-2 xl:grid-cols-3">
+          {projects
+            .slice()
+            .reverse()
+            .map((project) => (
+              <ProjectCard key={project.id} project={project} />
+            ))}
+        </div>
+      </section>
     </div>
   );
 }

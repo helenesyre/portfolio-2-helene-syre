@@ -90,6 +90,10 @@
   --color-black-700: #090909;
   --color-black-800: #070707;
   --color-black-900: #050505;
+
+  /* Other colors */
+  --color-violet-500: #a161fb;
+  --color-teal-500: #2a9078;
 }
 
 /* Typography */

@@ -3,10 +3,16 @@ import { projects } from "../data/projects";
 
 export default function ProjectsPage() {
   return (
-    <div>
-      {projects.map((project) => (
-        <ProjectCard key={project.id} project={project} />
-      ))}
+    <div className="px-16 py-14">
+      <h1 className="mb-12">Projects</h1>
+      <div className="grid grid-cols-1 gap-10 lg:grid-cols-2 xl:grid-cols-3">
+        {projects
+          .slice()
+          .reverse()
+          .map((project) => (
+            <ProjectCard key={project.id} project={project} />
+          ))}
+      </div>
     </div>
   );
 }
