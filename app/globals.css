@@ -91,6 +91,8 @@
   --color-black-800: #070707;
   --color-black-900: #050505;
 }
+
+/* Typography */
 @layer base {
   body {
     @apply font-body text-base bg-black-500;
@@ -103,6 +105,30 @@
   h5,
   h6 {
     @apply font-heading text-white-500;
+  }
+
+  h1 {
+    @apply text-3xl md:text-5xl font-normal;
+  }
+
+  h2 {
+    @apply text-2xl md:text-3xl font-normal;
+  }
+
+  h3 {
+    @apply text-xl md:text-2xl font-normal;
+  }
+
+  h4 {
+    @apply text-lg font-normal;
+  }
+
+  h5 {
+    @apply text-base font-normal;
+  }
+
+  h6 {
+    @apply text-sm font-normal;
   }
 
   p,
