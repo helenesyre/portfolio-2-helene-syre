@@ -1,12 +1,14 @@
 import { projects } from "./data/projects";
 import ProjectCard from "./_components/cards/ProjectCard";
 import Button from "./_components/ui/Button";
+import Header from "./_components/header/Header";
 
 export default function Home() {
   return (
-    <div className="px-16">
+    <div>
+      <Header />
       {/* Projects section */}
-      <section className="my-48">
+      <section className="px-16 my-48">
         <div className="flex items-center justify-between mb-12">
           <h2>Projects</h2>
           <Button variant="medium" color="tertiary" href="/projects">

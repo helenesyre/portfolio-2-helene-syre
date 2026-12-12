@@ -11,18 +11,21 @@ import {
 
 export default function Navbar() {
   const pathname = usePathname();
+  const isHome = pathname === "/";
   return (
-    <nav className="flex items-center justify-between px-16 py-8">
+    <nav
+      className={`flex items-center justify-between px-16 py-8 ${isHome ? "absolute top-0 left-0 w-full z-50" : ""}`}
+    >
       <Link href="/">
         <Logo />
       </Link>
       <ul className="flex gap-8">
         <li>
           <Link
-            href="#"
-            className="hover:text-bluebell-500 transition-colors duration-300"
+            href="/"
+            className={`hover:text-bluebell-500 transition-colors duration-300 ${pathname === "/" ? "text-bluebell-500" : ""}`}
           >
-            Skills & Services
+            Home
           </Link>
         </li>
         <li>
