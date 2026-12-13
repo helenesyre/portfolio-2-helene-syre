@@ -2,11 +2,14 @@ import { projects } from "./data/projects";
 import ProjectCard from "./_components/cards/ProjectCard";
 import Button from "./_components/ui/Button";
 import Header from "./_components/header/Header";
+import ServicesList from "./_components/ui/ServicesList";
 
 export default function Home() {
   return (
     <div>
       <Header />
+      {/* Services section */}
+      <ServicesList />
       {/* Projects section */}
       <section className="px-6 md:px-10 lg:px-16 my-48">
         <div className="flex items-center justify-between mb-12">
