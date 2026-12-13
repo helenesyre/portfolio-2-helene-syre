@@ -8,7 +8,7 @@ export default function Home() {
     <div>
       <Header />
       {/* Projects section */}
-      <section className="px-16 my-48">
+      <section className="px-6 md:px-10 lg:px-16 my-48">
         <div className="flex items-center justify-between mb-12">
           <h2>Projects</h2>
           <Button variant="medium" color="tertiary" href="/projects">
