@@ -14,7 +14,7 @@ export default function Navbar() {
   const isHome = pathname === "/";
   return (
     <nav
-      className={`flex items-center justify-between px-16 py-8 ${isHome ? "absolute top-0 left-0 w-full z-50" : ""}`}
+      className={`flex items-center justify-between px-6 md:px-10 lg:px-16 py-8 ${isHome ? "absolute top-0 left-0 w-full z-50" : ""}`}
     >
       <Link href="/">
         <Logo />

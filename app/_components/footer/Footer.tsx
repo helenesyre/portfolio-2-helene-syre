@@ -9,7 +9,7 @@ import {
 
 export default function Footer() {
   return (
-    <footer className="flex items-center justify-between px-16 py-8 bg-bluebell-500">
+    <footer className="flex items-center justify-between px-6 md:px-10 lg:px-16 py-8 bg-bluebell-500">
       <Link href="/">
         <Logo textColor="#0c0c0c" accentColor="#0c0c0c" />
       </Link>
