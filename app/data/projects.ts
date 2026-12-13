@@ -3,19 +3,20 @@ import type { Project } from "../_lib/types";
 export const projects: Project[] = [
   {
     id: 1,
-    slug: "semester-project-2",
-    title: "Semester Project 2",
-    subtitle: "Nudge",
+    slug: "css-frameworks",
+    title: "CSS Frameworks",
+    subtitle: "Thread",
     description:
-      "An auction website built for students at Noroff. Students can create and bid on listings, and manage their profiles.",
-    image: "/images/projects/nudge.jpg",
+      "This project we had to use Tailwind CSS to style a social media application.",
+    image: "/images/projects/thread.jpg",
     tags: [
       { label: "HTML", color: "html" },
       { label: "JS", color: "javascript" },
       { label: "Tailwind", color: "tailwind" },
     ],
-    gitHubUrl: "https://github.com/helenesyre/SP2-helene-syre",
-    liveUrl: "https://helenesyre.github.io/SP2-helene-syre/#/",
+    gitHubUrl:
+      "https://github.com/helenesyre/CSS-frameworks-helene-syre/tree/css-frameworks",
+    liveUrl: "https://helenesyre.github.io/CSS-frameworks-helene-syre/",
   },
   {
     id: 2,
@@ -35,18 +36,18 @@ export const projects: Project[] = [
   },
   {
     id: 3,
-    slug: "project-exam-2",
-    title: "Project Exam 2",
-    subtitle: "Holidaze",
+    slug: "semester-project-2",
+    title: "Semester Project 2",
+    subtitle: "Nudge",
     description:
-      "Holidaze is a booking platform for holiday accommodations built with Noroff's Online Shop API.",
-    image: "/images/projects/holidaze.jpg",
+      "An auction website built for students at Noroff. Students can create and bid on listings, and manage their profiles.",
+    image: "/images/projects/nudge.jpg",
     tags: [
-      { label: "React", color: "react" },
-      { label: "TS", color: "typescript" },
+      { label: "HTML", color: "html" },
+      { label: "JS", color: "javascript" },
       { label: "Tailwind", color: "tailwind" },
     ],
-    gitHubUrl: "https://github.com/helenesyre/PE2-helene-syre",
-    liveUrl: "https://pe2-helene-syre.vercel.app/",
+    gitHubUrl: "https://github.com/helenesyre/SP2-helene-syre",
+    liveUrl: "https://helenesyre.github.io/SP2-helene-syre/#/",
   },
 ];
