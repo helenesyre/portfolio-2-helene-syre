@@ -1,5 +1,19 @@
 import { projects } from "@/app/data/projects";
 import { Suspense } from "react";
+import Breadcrumb from "@/app/_components/ui/Breadcrumbs";
+import Image from "next/image";
+import Button from "@/app/_components/ui/Button";
+import { ExternalLink } from "lucide-react";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faGithub } from "@fortawesome/free-brands-svg-icons/faGithub";
+import ShareButton from "@/app/_components/ui/ShareButton";
+import { notFound } from "next/navigation";
+
+export async function generateStaticParams() {
+  return projects.map((project) => ({
+    slug: project.slug,
+  }));
+}
 
 export default function ProjectDetails({
   params,
@@ -24,13 +38,73 @@ async function ProjectContent({
   const project = projects.find((p) => p.slug === slug);
 
   if (!project) {
-    return <p>Project not found</p>;
+    return notFound();
   }
 
   return (
-    <section className="px-16 py-14">
-      <h1>{project.title}</h1>
-      <p>{project.description}</p>
+    <section className="pt-6 md:pt-10 lg:pt-14">
+      <div className="px-6 md:px-10 lg:px-16 mb-24">
+        <div className="mb-12">
+          <Breadcrumb />
+          <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+            <h1 className="mt-4 max-w-lg lg:max-w-2xl">{project.title}</h1>
+            <ShareButton title={project.title} />
+          </div>
+        </div>
+        <div>
+          <Image
+            src={project.image}
+            alt={project.alt}
+            width={800}
+            height={600}
+            loading="eager"
+            className="w-full max-h-150 object-cover rounded-lg"
+          />
+          <p className="mt-4 text-center italic">
+            {project.details?.imageCaption}
+          </p>
+        </div>
+      </div>
+      <div className="bg-dark-gray-500 px-6 md:px-10 lg:px-16 py-16 flex flex-col xl:flex-row gap-16 justify-between">
+        <div className="flex flex-col gap-8 max-w-lg w-full">
+          <h2 className="text-3xl md:text-4xl">{project.details?.slogan}</h2>
+          <div className="flex gap-4">
+            {project.liveUrl && (
+              <Button
+                variant="medium"
+                color="primary"
+                href={project.liveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <ExternalLink size={20} strokeWidth={1.5} />
+                Live Demo
+              </Button>
+            )}
+            {project.gitHubUrl && (
+              <Button
+                variant="medium"
+                color="primary"
+                href={project.gitHubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <FontAwesomeIcon icon={faGithub} size="lg" />
+                GitHub
+              </Button>
+            )}
+          </div>
+        </div>
+        <div className="flex flex-col gap-10 lg:gap-16 max-w-2xl">
+          <p className="lead-text">{project.details?.detailedDescription}</p>
+          {project.details?.sections?.map((section, index) => (
+            <div key={index}>
+              <h3 className="mb-4">{section.title}</h3>
+              <p>{section.content}</p>
+            </div>
+          ))}
+        </div>
+      </div>
     </section>
   );
 }

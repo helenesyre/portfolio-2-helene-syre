@@ -5,6 +5,19 @@ export type ProjectTag = {
   color: TagColorVariantType;
 };
 
+export type ProjectSection = {
+  title: string;
+  content: string;
+};
+
+export type ProjectDetails = {
+  imageCaption?: string;
+  timeline?: string;
+  slogan?: string;
+  detailedDescription?: string;
+  sections?: ProjectSection[];
+};
+
 export type Project = {
   id: number;
   slug: string;
@@ -12,7 +25,9 @@ export type Project = {
   subtitle?: string;
   description: string;
   image: string;
+  alt: string;
   tags?: ProjectTag[];
   gitHubUrl?: string;
   liveUrl?: string;
+  details?: ProjectDetails;
 };

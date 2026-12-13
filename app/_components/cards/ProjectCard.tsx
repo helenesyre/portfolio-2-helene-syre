@@ -20,7 +20,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
         >
           <Image
             src={project.image}
-            alt={`Screenshot of ${project.subtitle}`}
+            alt={project.alt}
             fill
             loading="eager"
             sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
