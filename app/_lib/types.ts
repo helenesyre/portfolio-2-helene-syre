@@ -1,5 +1,6 @@
 import type { TagColorVariantType } from "../_components/ui/Tags";
 
+// Projects related types
 export type ProjectTag = {
   label: string;
   color: TagColorVariantType;
@@ -30,4 +31,32 @@ export type Project = {
   gitHubUrl?: string;
   liveUrl?: string;
   details?: ProjectDetails;
+};
+
+// Experience related types
+export type Experience = {
+  id: number;
+  companyLogo?: React.ReactNode;
+  role: string;
+  company: string;
+  startDate: string;
+  endDate?: string;
+};
+
+// Education related types
+export type Education = {
+  id: number;
+  schoolLogo?: React.ReactNode;
+  degree: string;
+  school: string;
+  startDate: string;
+  endDate?: string;
+};
+
+// Skills related types
+export type Skill = {
+  id: number;
+  icon?: React.ReactNode;
+  title: string;
+  description: string;
 };

@@ -145,4 +145,8 @@
   .lead-text {
     @apply text-lg font-medium;
   }
+
+  .label-text {
+    @apply text-sm;
+  }
 }

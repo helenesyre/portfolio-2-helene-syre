@@ -1,0 +1,13 @@
+export default function NoroffLogo() {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 23.72 40"
+      width="23.72"
+      height="40"
+      fill="currentColor"
+    >
+      <polygon points="19.5 18.9 19.5 4.22 11.86 4.22 11.86 0 23.72 0 23.72 26.54 20.2 26.54 4.22 7.64 4.22 24.42 11.77 33.36 15.79 28.75 19.09 31.46 11.76 40 0 26.03 0 0 3.52 0 19.5 18.9" />
+    </svg>
+  );
+}

@@ -51,3 +51,17 @@ I had changed the glow to `hover:shadow-bluebell-500/60`, but it only showed und
 The gradient fade now works smoothly with the `before:` layer, and the glow has been removed.
 
 ---
+
+## About page SVG width and height errors
+
+**Tool used:** Claude Code (Claude Opus 5.5) in VS Code
+
+**Date:** 13 December 2026
+
+**Purpose:** I was getting width and height errors for SVGs on the About page. I had some idea that it was because I used "auto" for the width and height attributes in the SVGs.
+
+**Outcome:** The AI confirmed that using "auto" for the width and height attributes in SVGs can cause errors because the browser expects numeric values. It recommended either specifying explicit numeric width and height values or using CSS to control the size.
+
+**After using AI:** I accepted the AI's recommended height numbers based of my width numbers. I looked over to see if it looked correct and the SVGs now display without any width or height errors.
+
+---
