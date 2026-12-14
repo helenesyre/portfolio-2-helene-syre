@@ -15,7 +15,7 @@ export default function SkillCard({ skill }: { skill: Skills }) {
           loop
           width="1280"
           height="800"
-          className="overflow-hidden rounded-lg lottie-animation"
+          className="overflow-hidden rounded-lg lottie-animation h-full"
         />
       </div>
       <div>
