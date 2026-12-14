@@ -6,7 +6,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
   faGithub,
   faInstagram,
-  faLinkedin,
+  faLinkedinIn,
 } from "@fortawesome/free-brands-svg-icons";
 
 export default function Navbar() {
@@ -85,7 +85,7 @@ export default function Navbar() {
             rel="noopener noreferrer"
           >
             <FontAwesomeIcon
-              icon={faLinkedin}
+              icon={faLinkedinIn}
               className="text-xl text-white-500 hover:text-bluebell-500 transition-colors duration-300"
             />
           </Link>

@@ -4,7 +4,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
   faGithub,
   faInstagram,
-  faLinkedin,
+  faLinkedinIn,
 } from "@fortawesome/free-brands-svg-icons";
 
 export default function Footer() {
@@ -45,7 +45,7 @@ export default function Footer() {
             rel="noopener noreferrer"
           >
             <FontAwesomeIcon
-              icon={faLinkedin}
+              icon={faLinkedinIn}
               className="text-xl text-black-500 hover:text-white-500 transition-colors duration-300"
             />
           </Link>
