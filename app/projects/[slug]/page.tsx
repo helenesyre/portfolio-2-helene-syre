@@ -65,10 +65,13 @@ async function ProjectContent({
           </p>
         </div>
       </div>
+      {/* Project details section */}
       <div className="bg-dark-gray-500 px-6 md:px-10 lg:px-16 py-16 flex flex-col xl:flex-row gap-16 justify-between">
         <div className="flex flex-col gap-8 max-w-lg w-full">
+          {/* Project slogan */}
           <h2 className="text-3xl md:text-4xl">{project.details?.slogan}</h2>
           <div className="flex gap-4">
+            {/* Project links */}
             {project.liveUrl && (
               <Button
                 variant="medium"
@@ -96,7 +99,11 @@ async function ProjectContent({
           </div>
         </div>
         <div className="flex flex-col gap-10 lg:gap-16 max-w-2xl">
-          <p className="lead-text">{project.details?.detailedDescription}</p>
+          {/* Project detailed description */}
+          <p className="lead-text font-semibold">
+            {project.details?.detailedDescription}
+          </p>
+          {/* Project sections */}
           {project.details?.sections?.map((section, index) => (
             <div key={index}>
               <h3 className="mb-4">{section.title}</h3>
