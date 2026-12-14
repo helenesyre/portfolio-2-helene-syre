@@ -54,9 +54,8 @@ export type Education = {
 };
 
 // Skills related types
-export type Skill = {
-  id: number;
-  icon?: React.ReactNode;
-  title: string;
+export type Skills = {
+  name: string;
+  animation: string;
   description: string;
 };

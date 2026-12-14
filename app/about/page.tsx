@@ -3,6 +3,8 @@ import ExperienceCard from "@/app/_components/cards/ExperienceCard";
 import { experience } from "@/app/data/experience";
 import { education } from "@/app/data/education";
 import EducationCard from "@/app/_components/cards/EducationCard";
+import SkillCard from "../_components/cards/SkillCard";
+import { skills } from "../data/skills";
 
 export default function About() {
   return (
@@ -45,6 +47,13 @@ export default function About() {
         </div>
         <div>
           <h2 className="mb-8">What I do</h2>
+          <ul className="flex flex-col gap-6">
+            {skills.map((skill) => (
+              <li key={skill.name}>
+                <SkillCard skill={skill} />
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </div>
