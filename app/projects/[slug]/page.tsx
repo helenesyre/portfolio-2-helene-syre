@@ -104,12 +104,14 @@ async function ProjectContent({
             {project.details?.detailedDescription}
           </p>
           {/* Project sections */}
-          {project.details?.sections?.map((section, index) => (
-            <div key={index}>
-              <h3 className="mb-4">{section.title}</h3>
-              <p>{section.content}</p>
-            </div>
-          ))}
+          <div className="flex flex-col gap-8">
+            {project.details?.sections?.map((section, index) => (
+              <div key={index}>
+                <h3 className="mb-4">{section.title}</h3>
+                <p>{section.content}</p>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </section>
