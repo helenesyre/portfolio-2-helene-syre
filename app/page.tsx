@@ -13,7 +13,10 @@ export default function Home() {
       {/* Services section */}
       <ServicesList />
       {/* Projects section */}
-      <section className="px-6 md:px-10 lg:px-16 my-48">
+      <section
+        id="projects"
+        className="scroll-mt-10 md:scroll-mt-24 px-6 md:px-10 lg:px-16 my-48"
+      >
         <div className="flex items-center justify-between mb-12">
           <h2>Projects</h2>
           <Button variant="medium" color="tertiary" href="/projects">

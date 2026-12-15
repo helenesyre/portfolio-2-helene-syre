@@ -1,4 +1,5 @@
 import SplineAnimation from "./SplineAnimation";
+import Link from "next/link";
 
 export default function Header() {
   return (
@@ -11,9 +12,12 @@ export default function Header() {
           <span className="block mb-2">Front-end Developer,</span>
           <span className="block">UI &amp; UX Designer.</span>
         </h1>
-        <p className="absolute bottom-6 left-1/2 transform -translate-x-1/2 font-heading text-white-500/60">
+        <Link
+          href="#projects"
+          className="absolute bottom-6 left-1/2 transform -translate-x-1/2 font-heading text-white-500/60 pointer-events-auto"
+        >
           scroll down
-        </p>
+        </Link>
       </div>
       <SplineAnimation />
     </header>
