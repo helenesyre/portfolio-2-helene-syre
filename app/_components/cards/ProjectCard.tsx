@@ -54,7 +54,11 @@ export default function ProjectCard({ project }: ProjectCardProps) {
             target="_blank"
             rel="noopener noreferrer"
           >
-            <FontAwesomeIcon icon={faGithub} size="lg" />
+            <FontAwesomeIcon
+              icon={faGithub}
+              size="lg"
+              aria-label="GitHub repository"
+            />
           </Button>
           <Button
             variant="medium"

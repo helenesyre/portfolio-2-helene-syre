@@ -11,6 +11,7 @@ export default function Footer() {
   return (
     <footer className="flex items-center justify-between px-6 md:px-10 lg:px-16 py-8 bg-bluebell-500">
       <Link href="/">
+        <span className="sr-only text-black-500">Home</span>
         <Logo textColor="#0c0c0c" accentColor="#0c0c0c" />
       </Link>
       <ul className="flex gap-6">
@@ -23,6 +24,7 @@ export default function Footer() {
             <FontAwesomeIcon
               icon={faGithub}
               className="text-xl text-black-500 hover:text-white-500 transition-colors duration-300"
+              aria-label="GitHub"
             />
           </Link>
         </li>
@@ -35,6 +37,7 @@ export default function Footer() {
             <FontAwesomeIcon
               icon={faInstagram}
               className="text-xl text-black-500 hover:text-white-500 transition-colors duration-300"
+              aria-label="Instagram"
             />
           </Link>
         </li>
@@ -47,6 +50,7 @@ export default function Footer() {
             <FontAwesomeIcon
               icon={faLinkedinIn}
               className="text-xl text-black-500 hover:text-white-500 transition-colors duration-300"
+              aria-label="LinkedIn"
             />
           </Link>
         </li>

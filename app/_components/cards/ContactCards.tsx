@@ -16,6 +16,7 @@ export default function ContactCard() {
             size={24}
             strokeWidth={1.5}
             className="group-hover:scale-110 transition-all ease-in duration-300"
+            aria-label="Email"
           />
         </Link>
         <div>
@@ -38,6 +39,7 @@ export default function ContactCard() {
           <FontAwesomeIcon
             icon={faLinkedinIn}
             className="text-xl group-hover:scale-110 transition-all ease-in duration-300"
+            aria-label="LinkedIn"
           />
         </Link>
         <div>
@@ -62,6 +64,7 @@ export default function ContactCard() {
           <FontAwesomeIcon
             icon={faGithub}
             className="text-xl group-hover:scale-110 transition-all ease-in duration-300"
+            aria-label="GitHub"
           />
         </Link>
         <div>

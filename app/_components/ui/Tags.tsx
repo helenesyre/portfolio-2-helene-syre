@@ -26,7 +26,7 @@ export enum TagColorVariant {
   javascript = "bg-bluebell-500 text-black-500",
   typescript = "bg-navy-500 text-white-500",
   react = "bg-violet-500 text-white-500",
-  tailwind = "bg-teal-500 text-white-500",
+  tailwind = "bg-dark-green text-white-500",
 }
 // Tag color variant type definition
 export type TagColorVariantType = keyof typeof TagColorVariant;
