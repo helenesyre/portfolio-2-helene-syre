@@ -17,7 +17,7 @@ export const projects: Project[] = [
     ],
     gitHubUrl:
       "https://github.com/helenesyre/CSS-frameworks-helene-syre/tree/css-frameworks",
-    liveUrl: "https://helenesyre.github.io/CSS-frameworks-helene-syre/",
+    liveUrl: "https://css-frameworks-helene-syre.vercel.app/",
     details: {
       imageCaption: "Thread project mockup",
       timeline: "Spring 2023",
