@@ -1,8 +1,8 @@
 # Portfolio 2
 
-This project is my second portfolio project, showcasing my skills in web development, design, and building interactive user interfaces.
-
 **Desktop:** ![Homepage Desktop](/public/images/portfolio-desktop.jpg)
+
+This project is my second portfolio project, showcasing my skills in web development, design, and building interactive user interfaces.
 
 Project Link: [https://www.helenesyre.no/](https://www.helenesyre.no/)
 
