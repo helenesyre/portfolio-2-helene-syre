@@ -30,7 +30,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${sora.variable} ${poppins.variable} h-full antialiased`}
+      data-scroll-behavior="smooth"
+      className={`${sora.variable} ${poppins.variable} h-full antialiased motion-safe:scroll-smooth`}
     >
       <body className="min-h-full flex flex-col">
         {/* Navigation */}
